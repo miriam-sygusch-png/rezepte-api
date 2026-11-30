@@ -1,0 +1,8 @@
+# Docker-Dateien
+Dockerfile
+.dockerignore
+docker-compose.yml
+
+#Umgebung
+node_modules
+.env
