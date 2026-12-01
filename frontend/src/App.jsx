@@ -11,10 +11,19 @@ export default function App() {
   }, []);
 
   return (
-    <ul>
-      {rezepte.map((r) => (
-        <li key={r.id}>{r.titel} — {r.minuten} Min, {r.portionen} Portionen</li>
-      ))}
-    </ul>
+    <main className="container">
+      <h1>Meine Rezepte</h1>
+      <ul className="rezept-liste">
+        {rezepte.map((r) => (
+          <li key={r.id} className="rezept-karte">
+            <span className="rezept-titel">{r.titel}</span>
+            <div className="rezept-meta">
+              <span className="badge">{r.minuten} Min.</span>
+              <span className="badge">{r.portionen} Portionen</span>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </main>
   );
 }
