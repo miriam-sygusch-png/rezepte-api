@@ -15,7 +15,7 @@ services:
 
   api:
     container_name: rezepte-api
-    build: .                 # Image aus deiner Dockerfile bauen
+    build: ./backend                 # Image aus deiner Dockerfile bauen
     restart: always
     ports:
       - "3000:3000"
