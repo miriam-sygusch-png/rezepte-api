@@ -5,7 +5,7 @@ export default function App() {
   const [rezepte, setRezepte] = useState([]);
 
   useEffect(() => {
-    fetch("/api/rezepte")            // Vite nimmt "/api" vorm Weiterleiten raus
+    fetch("/api/recipes")            // Vite nimmt "/api" vorm Weiterleiten raus
       .then((r) => r.json())
       .then(setRezepte);
   }, []);
